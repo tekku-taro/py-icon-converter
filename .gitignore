@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 仮想環境
+.venv/
+venv/
+env/
+
+# ビルド・配信物
+dist/
+build/
+wheelhouse/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS / ファイルシステム
+.DS_Store
+Thumbs.db
+
+# 画像・アイコンファイル
+*.ico
+*icon_*.png
+*.png
+*.jpg
